@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EventHub | Join Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <header>
+        <div class="logo">EventHub ✨</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="join.html" class="active">Explore & Join</a>
+            <a href="host.html">Host Dashboard</a>
+        </nav>
+    </header>
+
+    <div class="main-layout">
+        <section class="join-section glass-box">
+            <h2>🌍 Available Events</h2>
+            <div id="availableGrid" class="card-grid">
+                </div>
+        </section>
+
+        <section class="booked-section glass-box border-glow">
+            <h2>🎟 My Booked Tickets</h2>
+            <div id="bookedGrid" class="card-grid">
+                </div>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

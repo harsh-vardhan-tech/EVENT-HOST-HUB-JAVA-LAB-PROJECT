@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EventHub | Discover & Host</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <canvas id="bgCanvas"></canvas>
+
+    <header>
+        <div class="logo">EventHub ✨</div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="join.html">Explore & Join</a>
+            <a href="host.html">Host Dashboard</a>
+        </nav>
+    </header>
+
+    <div class="scroll-container">
+        <section class="panel hero" id="panel1">
+            <div class="content-box">
+                <h1 class="title">EventHub</h1>
+                <p class="tagline">The Ultimate Experience Platform</p>
+                <p class="scroll-hint">Scroll to explore ↓</p>
+            </div>
+        </section>
+
+        <section class="panel glass-panel" id="panel2">
+            <div class="content-box">
+                <h2>Why Choose EventHub?</h2>
+                <div class="feature-grid">
+                    <div class="feat-card">
+                        <h3>🎟 Book Instantly</h3>
+                        <p>Find and secure your spot in seconds.</p>
+                    </div>
+                    <div class="feat-card">
+                        <h3>🎤 Host Seamlessly</h3>
+                        <p>Manage your own events with our powerful dashboard.</p>
+                    </div>
+                    <div class="feat-card">
+                        <h3>❌ Cancel Anytime</h3>
+                        <p>Flexible booking management for users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel glass-panel" id="panel3">
+            <div class="content-box">
+                <h2>Ready to Dive In?</h2>
+                <div class="cta-buttons">
+                    <a href="join.html" class="btn primary">Browse Events</a>
+                    <a href="host.html" class="btn secondary">Host an Event</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
